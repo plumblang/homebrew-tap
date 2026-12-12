@@ -1,21 +1,21 @@
 class Plumb < Formula
   desc "Top-down verifier for physical correspondence, observational constraints, and explicit assumption lineage"
   homepage "https://plumb-lang.sh"
-  version "0.3.0"
+  version "0.4.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/plumblang/plumb/releases/download/v0.3.0/plumb-aarch64-apple-darwin.tar.xz"
-      sha256 "fa4a69b492e9f548ab6ab945e01d68bb699149d6457c6b7683aff11e2327aa64"
+      url "https://github.com/plumblang/plumb/releases/download/v0.4.0/plumb-aarch64-apple-darwin.tar.xz"
+      sha256 "3332c3e2ab8b4988dd2ee0bacc36bbd86a234705423d15cddf92158ef0ededa9"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/plumblang/plumb/releases/download/v0.3.0/plumb-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "86e28f5988a0cce9e39b61d478e3a4864ab89e02fb2359da40d1526244df6cdd"
+      url "https://github.com/plumblang/plumb/releases/download/v0.4.0/plumb-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "946c3531c975307b3772db443e86ab7d26dc8dc6c0e04137215d2356d4a3eb40"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/plumblang/plumb/releases/download/v0.3.0/plumb-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "3278a9bb61a0f29c3df8b6a2afe907a419a0c99a3718003b3e40989036f5b2cc"
+      url "https://github.com/plumblang/plumb/releases/download/v0.4.0/plumb-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "c9d02ed22482e08aa22a804cffe0c09e3670968ceabd36210ca3d7033b20a723"
     end
   end
   license "BSD-3-Clause"
